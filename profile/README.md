@@ -2,6 +2,9 @@
 
 **[VizHub](https://vizhub.com/)** is a platform for creating, exploring, and sharing interactive data visualizations. This organization contains open-source building blocks, research prototypes, and educational materials related to VizHub.
 
+<img width="1740" height="822" alt="image" src="https://github.com/user-attachments/assets/b52114a8-acbf-49e6-89ee-dc3cad49ab34" />
+
+
 ## Explore the projects
 
 - **[VZCode](https://github.com/vizhub-studio/vzcode)** — a code editor with real-time collaboration capabilities.
